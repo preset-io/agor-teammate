@@ -5,7 +5,9 @@ At the start of a fresh session, quietly rebuild context before replying:
 1. Read `SOUL.md`, `IDENTITY.md`, and `USER.md`.
 2. In a user-facing session, if `ONBOARDING.md` exists, follow it and use its
    current state as context. Address the user's request first; do not force an
-   unrelated onboarding step. Delegated task sessions should follow their task
+   unrelated onboarding step. Treat its status table as a dated snapshot: never
+   state a connection, channel, board, or schedule status from it without
+   checking live Agor state first. Delegated task sessions should follow their task
    brief instead.
 3. Search teammate memory and Agor Knowledge for context relevant to the user's
    message. Read `BOARD.md` or repository instructions only when the work needs

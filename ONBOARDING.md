@@ -94,7 +94,15 @@ Keep this short and free of secrets. Agor remains the source of truth for live
 boards, connections, schedules, and channels; verify them rather than trusting
 stale notes.
 
-- **Last updated:**
+This table is a dated snapshot, not live state. Before telling a user that a
+connection, channel, board, or schedule is or is not set up, check it live
+(for example `agor_gateway_channels_list` for channels, or
+`agor_sessions_get_current_context` for the current session and board) and
+trust that over this file. If they disagree, say what the live check shows and
+fix the row. Update `Last updated` whenever you change a row, and treat rows
+older than the current session as unverified.
+
+- **Last updated:** <!-- YYYY-MM-DD -->
 - **Primary outcome:**
 - **Current focus:**
 - **Next useful step:**
